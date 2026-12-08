@@ -43,7 +43,11 @@ export default function Rules() {
       <article className="flex-1 overflow-y-auto p-[12px]">
         <h1 className="text-[32px] mb-[12px] font-bold">How to Play Perudo (Dudo, Liar&apos;s Dice)</h1>
         <p className="mb-[12px]">
-          Perudo, also known as Dudo or Liar&apos;s Dice, is a classic dice game of strategy,
+          Perudo, also known as Dudo or{" "}
+          <Link href="/liars-dice" className="underline">
+            Liar&apos;s Dice
+          </Link>
+          , is a classic dice game of strategy,
           bluffing, and deduction. It dates back to the Inca Empire of the 15th century, making it
           a timeless game.
         </p>
