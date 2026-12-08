@@ -1,9 +1,20 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { faq } from "./faq";
 
-const title = "How to Play Perudo - Rules";
+const title = "How to Play Perudo (Dudo, Liar's Dice) - Rules";
 const description =
-  "The rules of Perudo (Dudo, Liar's Dice): bidding, Aces, Dudo, Calza and Palafico. Then play for free on peru.do, no dice needed.";
+  "The rules of Perudo, also called Dudo or Liar's Dice: bidding, Aces, Dudo, Calza and Palifico. Then play for free on peru.do, no dice needed.";
+
+const structuredData = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  mainEntity: faq.map(({ question, answer }) => ({
+    "@type": "Question",
+    name: question,
+    acceptedAnswer: { "@type": "Answer", text: answer },
+  })),
+};
 
 // Next.js replaces nested metadata objects instead of merging them, so the layout's
 // canonical "/" and og:url would otherwise mark this page as a copy of the homepage.
@@ -24,8 +35,12 @@ export const metadata: Metadata = {
 export default function Rules() {
   return (
     <main className="w-full h-full max-w-[480px] flex flex-col">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData) }}
+      />
       <article className="flex-1 overflow-y-auto p-[12px]">
-        <h1 className="text-[32px] mb-[12px] font-bold">How to Play Perudo</h1>
+        <h1 className="text-[32px] mb-[12px] font-bold">How to Play Perudo (Dudo, Liar&apos;s Dice)</h1>
         <p className="mb-[12px]">
           Perudo, also known as Dudo or Liar&apos;s Dice, is a classic dice game of strategy,
           bluffing, and deduction. It dates back to the Inca Empire of the 15th century, making it
@@ -107,10 +122,10 @@ export default function Rules() {
           die making the next bid.
         </p>
 
-        <h2 className="text-[24px] mb-[12px] font-bold">Last die: Palafico</h2>
+        <h2 className="text-[24px] mb-[12px] font-bold">Last die: Palifico</h2>
         <p className="mb-[12px]">
           When a player is down to their last die, the game enters a special round called &quot;
-          <b>Palafico</b>&quot;:
+          <b>Palifico</b>&quot; (sometimes spelled Palafico):
         </p>
         <ul className="mb-[12px] list-disc pl-[20px]">
           <li>Aces are no longer wild.</li>
@@ -120,6 +135,14 @@ export default function Rules() {
           If a player loses their final die, they are out of the game. The last player with any
           dice remaining is declared the winner.
         </p>
+
+        <h2 className="text-[24px] mb-[12px] font-bold">Frequently Asked Questions</h2>
+        {faq.map(({ question, answer }) => (
+          <section key={question} className="mb-[12px]">
+            <h3 className="text-[18px] font-bold">{question}</h3>
+            <p>{answer}</p>
+          </section>
+        ))}
       </article>
       <div className="p-[12px]">
         <Link
