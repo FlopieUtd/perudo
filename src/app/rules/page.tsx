@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { ogImage } from "../../utils/ogImage";
 import { faq } from "./faq";
 
 const title = "How to Play Perudo (Dudo, Liar's Dice) - Rules";
@@ -27,9 +28,9 @@ export const metadata: Metadata = {
     url: "https://peru.do/rules",
     title,
     description,
-    images: [{ url: "/perudo.webp", alt: "Perudo", width: 500, height: 500 }],
+    images: [ogImage],
   },
-  twitter: { title, description },
+  twitter: { card: "summary_large_image", title, description, images: [ogImage] },
 };
 
 export default function Rules() {

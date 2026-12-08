@@ -1,10 +1,14 @@
 import type { Metadata } from "next";
 import Script from "next/script";
 import "./globals.css";
+import { ogImage } from "../utils/ogImage";
+
+const title = "Perudo Online - Play with Friends for Free";
+const description = "Play Perudo online with friends. No dice needed - start your game now!";
 
 export const metadata: Metadata = {
-  title: "Perudo Online - Play with Friends for Free",
-  description: "Play Perudo online with friends. No dice needed - start your game now!",
+  title,
+  description,
   keywords: "Perudo, Liar's Dice, Dice Game, Online, Perudo Online, Liar's Dice Online",
   authors: [{ name: "Floris de Haan" }],
   metadataBase: new URL("https://peru.do"),
@@ -12,8 +16,11 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     url: "https://peru.do",
-    images: [{ url: "/perudo.webp", alt: "Perudo", width: 500, height: 500 }],
+    title,
+    description,
+    images: [ogImage],
   },
+  twitter: { card: "summary_large_image", title, description, images: [ogImage] },
   icons: {
     icon: "/favicon.png",
     apple: "/favicon.png",
