@@ -57,13 +57,14 @@ export const Die = ({
       }}
     >
       <div id="die-side" className="side one">
-        {showFaces && (
-          <img
-            src="./perudo.webp"
-            alt="perudo"
-            style={{ width: 70, height: 70 }}
-          />
-        )}
+        {/* Kept mounted while faces are hidden so the image is fetched and decoded before the
+            first roll; mounting it on reveal made it pop in a moment after the dice landed. */}
+        <img
+          src="/perudo.webp"
+          alt="perudo"
+          decoding="sync"
+          style={{ width: 70, height: 70, visibility: showFaces ? "visible" : "hidden" }}
+        />
       </div>
       <div id="die-side-two" className="side two">
         {showFaces && (
