@@ -14,6 +14,14 @@
   --doc-height: 100vh;
 }
 
+/* On mobile, 100vh includes the area behind the browser's address bar, which hides the sticky
+   play button on pages without the game's innerHeight fix. dvh is the visible height. */
+@supports (height: 100dvh) {
+  :root {
+    --doc-height: 100dvh;
+  }
+}
+
 body {
   margin: 0;
   font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Roboto", "Oxygen",
