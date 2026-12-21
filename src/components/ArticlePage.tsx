@@ -42,21 +42,21 @@ export const ArticlePage = ({ content, lang, playHref, footer }: ArticlePageProp
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData) }}
       />
-      <article className="flex-1 overflow-y-auto p-[12px]">
-        <h1 className="text-[32px] mb-[12px] font-bold">{content.h1}</h1>
+      <article className="flex-1 overflow-y-auto p-[12px] text-[14px]">
+        <h1 className="text-[24px] mb-[12px] font-bold">{content.h1}</h1>
         {content.sections.map((section, index) => (
           <section key={section.heading ?? index}>
             {section.heading && (
-              <h2 className="text-[24px] mb-[12px] font-bold">{section.heading}</h2>
+              <h2 className="text-[20px] mb-[12px] font-bold">{section.heading}</h2>
             )}
             {section.blocks.map(renderBlock)}
           </section>
         ))}
 
-        <h2 className="text-[24px] mb-[12px] font-bold">{content.faqHeading}</h2>
+        <h2 className="text-[20px] mb-[12px] font-bold">{content.faqHeading}</h2>
         {content.faq.map(({ question, answer }) => (
           <section key={question} className="mb-[12px]">
-            <h3 className="text-[18px] font-bold">{question}</h3>
+            <h3 className="text-[16px] font-bold">{question}</h3>
             <p>{answer}</p>
           </section>
         ))}

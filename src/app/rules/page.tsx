@@ -40,8 +40,8 @@ export default function Rules() {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData) }}
       />
-      <article className="flex-1 overflow-y-auto p-[12px]">
-        <h1 className="text-[32px] mb-[12px] font-bold">How to Play Perudo (Dudo, Liar&apos;s Dice)</h1>
+      <article className="flex-1 overflow-y-auto p-[12px] text-[14px]">
+        <h1 className="text-[24px] mb-[12px] font-bold">How to Play Perudo (Dudo, Liar&apos;s Dice)</h1>
         <p className="mb-[12px]">
           Perudo, also known as Dudo or{" "}
           <Link href="/liars-dice" className="underline">
@@ -56,13 +56,13 @@ export default function Rules() {
           navigates to peru.do on their mobile phone and the game can start!
         </p>
 
-        <h2 className="text-[24px] mb-[12px] font-bold">Setup</h2>
+        <h2 className="text-[20px] mb-[12px] font-bold">Setup</h2>
         <p className="mb-[12px]">
           Perudo is played with 2 to 6 players, each starting with 5 dice. The game begins with all
           players rolling their dice in secret, keeping the results hidden from opponents.
         </p>
 
-        <h2 className="text-[24px] mb-[12px] font-bold">Bidding Rules</h2>
+        <h2 className="text-[20px] mb-[12px] font-bold">Bidding Rules</h2>
         <p className="mb-[12px]">
           The first player makes a bid, guessing how many dice of a specific value are in play
           across all players&apos; dice. For example, a bid might be &quot;<b>three fives</b>
@@ -78,7 +78,7 @@ export default function Rules() {
           <li>Once a bid is made, the next player can either raise the bid or challenge it.</li>
         </ul>
 
-        <h2 className="text-[24px] mb-[12px] font-bold">How to Raise a Bid</h2>
+        <h2 className="text-[20px] mb-[12px] font-bold">How to Raise a Bid</h2>
         <p className="mb-[12px]">
           To raise a bid, a player must either increase the quantity of dice (e.g., &quot;
           <b>four fives</b>&quot;) or increase the value (e.g., &quot;<b>three sixes</b>&quot;),
@@ -96,7 +96,7 @@ export default function Rules() {
           </li>
         </ul>
 
-        <h2 className="text-[24px] mb-[12px] font-bold">Dudo: The Challenge</h2>
+        <h2 className="text-[20px] mb-[12px] font-bold">Dudo: The Challenge</h2>
         <p className="mb-[12px]">
           Instead of raising the bid, a player can challenge the previous bid by saying &quot;
           <b>Dudo</b>!&quot; This initiates a showdown where all players reveal their dice:
@@ -112,7 +112,7 @@ export default function Rules() {
           The next round begins with the player who lost a die starting the new bid.
         </p>
 
-        <h2 className="text-[24px] mb-[12px] font-bold">Exact Call: Calza</h2>
+        <h2 className="text-[20px] mb-[12px] font-bold">Exact Call: Calza</h2>
         <p className="mb-[12px]">
           A player can also declare &quot;<b>Calza</b>&quot; if they believe the bid is{" "}
           <b>exactly correct</b>. Note that Calza can be called by any player at any moment, except
@@ -127,7 +127,7 @@ export default function Rules() {
           die making the next bid.
         </p>
 
-        <h2 className="text-[24px] mb-[12px] font-bold">Last die: Palifico</h2>
+        <h2 className="text-[20px] mb-[12px] font-bold">Last die: Palifico</h2>
         <p className="mb-[12px]">
           When a player is down to their last die, the game enters a special round called &quot;
           <b>Palifico</b>&quot; (sometimes spelled Palafico):
@@ -141,10 +141,10 @@ export default function Rules() {
           dice remaining is declared the winner.
         </p>
 
-        <h2 className="text-[24px] mb-[12px] font-bold">Frequently Asked Questions</h2>
+        <h2 className="text-[20px] mb-[12px] font-bold">Frequently Asked Questions</h2>
         {faq.map(({ question, answer }) => (
           <section key={question} className="mb-[12px]">
-            <h3 className="text-[18px] font-bold">{question}</h3>
+            <h3 className="text-[16px] font-bold">{question}</h3>
             <p>{answer}</p>
           </section>
         ))}
