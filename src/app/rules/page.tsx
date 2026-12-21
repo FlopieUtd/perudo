@@ -152,7 +152,7 @@ export default function Rules() {
       <div className="p-[12px]">
         <Link
           href="/"
-          className="block w-full text-center bg-white rounded-[4px] py-[14px] uppercase text-[18px] font-bold tracking-[4px]"
+          className="pulse block w-full text-center bg-white rounded-[4px] py-[14px] uppercase text-[18px] font-bold tracking-[4px]"
         >
           Play perudo!
         </Link>

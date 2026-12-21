@@ -65,7 +65,7 @@ export const ArticlePage = ({ content, lang, playHref, footer }: ArticlePageProp
       <div className="p-[12px]">
         <Link
           href={playHref}
-          className="block w-full text-center bg-white rounded-[4px] py-[14px] uppercase text-[18px] font-bold tracking-[4px]"
+          className="pulse block w-full text-center bg-white rounded-[4px] py-[14px] uppercase text-[18px] font-bold tracking-[4px]"
         >
           {content.playCta}
         </Link>
